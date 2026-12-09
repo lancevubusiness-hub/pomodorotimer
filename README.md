@@ -1,2 +1,2 @@
 # Pomodoro Timer
-Runs standard 25 minutes on and 5 minutes off. The timer rings at the end. 
+Runs a standard 25-minute work session with a 5-minute break. The timer rings at the end. Keeps track of 25-minute loops. 
